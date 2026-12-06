@@ -534,3 +534,7 @@ Uygulama Maketleri     ░░░░░░░░░░░░░░░░░░░
 ![TEKNOFEST](https://img.shields.io/badge/TEKNOFEST-2026_Design_Competition-0055FF?style=flat-square)
 
 </div>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
