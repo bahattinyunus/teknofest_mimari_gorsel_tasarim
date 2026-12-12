@@ -1,3 +1,7 @@
+<!-- TEKNOFEST-REPOSITORY-NAME:START -->
+> **Canonical repository:** `teknofest-mimari-tasarim-kuantum-akis`
+<!-- TEKNOFEST-REPOSITORY-NAME:END -->
+
 <p align="center">
   <a href="https://www.teknofest.org/">
     <img src="https://img.shields.io/badge/TEKNOFEST_PROJECT-ARAT_DYNAMICS-0B3D91?style=for-the-badge" alt="TEKNOFEST Project by Arat Dynamics" />
@@ -265,7 +269,7 @@ graph TD
 ## 📂 Dosya Yapısı
 
 ```text
-teknofest_mimari_gorsel_tasarim/
+teknofest-mimari-tasarim-kuantum-akis/
 │
 ├── 📁 assets/
 │   ├── 📁 banner/                    # README banner görseli
