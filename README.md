@@ -77,7 +77,7 @@ beklenmektedir.
 
 ## 🎨 Tasarım Felsefesi ve İlkeler
 
-Projemiz, **"Quantum-Fluidity"** (Kuantum Akışkanlığı) teması üzerine inşa edilmiştir.
+Projemiz, **"KUANTUM AKIŞ"** (Kuantum Akışkanlığı) teması üzerine inşa edilmiştir.
 
 Geleceğin mimarisini; sert çizgilerin dijital akışla buluştuğu, rüzgarla konuşan ve ışığı içselleştiren formlarda görüyoruz. Tasarımlarımız yalnızca bir yüzey değil; bir **deneyim manifestosu**dur.
 
@@ -533,7 +533,7 @@ Uygulama Maketleri     ░░░░░░░░░░░░░░░░░░░
 
 **© 2026 TEKNOFEST Mimari ve Görsel Tasarım Yarışması**
 
-*Powered by Visionary Design Strategy · Quantum-Fluidity Theme*
+*Powered by Visionary Design Strategy · KUANTUM AKIŞ Theme*
 
 <br/>
 
